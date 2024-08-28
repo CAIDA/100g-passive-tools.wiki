@@ -7,6 +7,8 @@
 
 2) Check whether your `~/.aws/config` file has a default `region` specificed. If so, comment out or remove the `region` field.
 
+3) Confirm that the IP address/range you've provided on the request form matches the machine(s) you're running the recipes on. If they don't match, please email `data-info@caida.org` with the correct IP address/range. 
+
 ## (403) Forbidden Errors
 
 1) Confirm that your credentials match the ones in your confirmation email. Any spaces or additional characters will cause your request to fail.
