@@ -7,7 +7,10 @@
 
 2) Check whether your `~/.aws/config` file has a default `region` specificed. If so, comment out or remove the `region` field.
 
-3) Confirm that the IP address/range you've provided on the request form matches the machine(s) you're running the recipes on. If they don't match, please email `data-info@caida.org` with the correct IP address/range. 
+3) Confirm that the IP address/range you've provided on the request form matches the machine(s) you're running the recipes on. If they don't match, please email `data-info@caida.org` with the correct IP address/range.
+
+* Determine whether your device is behind a [DHCP](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) server, in which case you'll need to provide an IP range if you haven't already
+* Determine whether your machine is beind a [NAT](https://en.wikipedia.org/wiki/Network_address_translation) device, in which case you'll need to provide the outbound IP address that your machine maps to
 
 ## (403) Forbidden Errors
 
